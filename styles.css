@@ -1,0 +1,334 @@
+* ,*::after,*::before{
+    box-sizing: border-box;
+    margin: 0;
+    
+}
+body {
+    scroll-behavior: smooth;    
+    margin: 0;
+}
+:root {
+    --min-height: 100vh; 
+    --blue: #0078FF ;
+    --border-radius : 45%;
+}
+h2{
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: 48px;
+}
+    
+    /* navbar & header */
+    .navbar .dropdown:hover > .dropdown-menu,
+.navbar .dropend:hover > .dropdown-menu {
+  display: block;
+  margin-top: 0.125rem;
+}
+.navbar .dropdown-item:hover,
+ .dropend:hover {
+  color: #0478fa;
+  background-color: #fff;
+}
+.navbar {
+  background-color: rgba(0, 0, 0, 0.9) !important;
+}
+.navbar .nav-link {
+  color: inherit;
+}
+
+.navbar .navbar-nav > li {
+  padding-left: 20px;
+}
+.navbar .navbar-nav .na.active,
+.navbar .navbar-nav .na:hover {
+  color: #0478fa;
+}
+
+  .navbar .navbar-nav li .na {
+    position: relative;
+  }
+  .navbar .navbar-nav li .na::before {
+    content: "";
+    position: absolute;
+    height: 1.5px;
+    width: 0;
+    background-color: #fff;
+    bottom: -2px;
+    left: 0;
+    transition: width 0.3s ease;
+  }
+  .navbar .navbar-nav li .na:hover::before {
+    width: 85%;
+  }
+  .navbar .navbar-nav .na.active::before {
+    width: 80%;
+  }
+  .navbar .navbar-nav .na.active,
+  .navbar .navbar-nav .na:hover {
+    color: #fff;
+  }
+ 
+    .home {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.444), rgba(0, 0, 0, 0.444)),
+          url(./css/images/hero-bg.jpg);
+        background-position: center center;
+        background-size: cover;
+        background-attachment: fixed;
+      }
+      .home p::after {
+        content: " |";
+        animation-name: typing;
+        animation-duration: 10s;
+        animation-iteration-count: infinite;
+      }
+      .typing{
+        text-align: center;
+      }
+      .typing::after {
+        content: "|";
+        animation: typingSkill 8s steps(1) infinite;
+        white-space: nowrap;
+        overflow: hidden;
+        display: inline-block;
+      }
+    
+      @keyframes typingSkill {
+        0%   { content: "|"; }
+        2%   { content: "D|"; }
+        4%   { content: "De|"; }
+        6%   { content: "Dev|"; }
+        8%   { content: "Deve|"; }
+        10%  { content: "Devel|"; }
+        12%  { content: "Develo|"; }
+        14%  { content: "Develop|"; }
+        16%  { content: "Develope|"; }
+        18%  { content: "Developer|"; }
+        22%  { content: "Developer|"; }
+        24%  { content: "Develope|"; }
+        26%  { content: "Develop|"; }
+        28%  { content: "Develo|"; }
+        30%  { content: "Devel|"; }
+        32%  { content: "Deve|"; }
+        34%  { content: "Dev|"; }
+        36%  { content: "De|"; }
+        38%  { content: "Des|"; }
+        40%  { content: "Desi|"; }
+        42%  { content: "Desig|"; }
+        44%  { content: "Design|"; }
+        46%  { content: "Designe|"; }
+        48%  { content: "Designer|"; }
+        52%  { content: "Designer|"; }
+        54%  { content: "Designe|"; }
+        56%  { content: "Design|"; }
+        58%  { content: "Desig|"; }
+        60%  { content: "Desi|"; }
+        62%  { content: "Des|"; }
+        64%  { content: "Fr|"; }
+        66%  { content: "Fre|"; }
+        68%  { content: "Free|"; }
+        70%  { content: "Freel|"; }
+        72%  { content: "Freela|"; }
+        74%  { content: "Freelan|"; }
+        76%  { content: "Freelanc|"; }
+        78%  { content: "Freelance|"; }
+        80%  { content: "Freelancer|"; }
+        84%  { content: "Freelancer|"; }
+        86%  { content: "Freelance|"; }
+        88%  { content: "Freelanc|"; }
+        90%  { content: "Freelan|"; }
+        92%  { content: "Freela|"; }
+        94%  { content: "Free|"; }
+        95%  { content: "Ph|"; }
+        96%  { content: "Pho|"; }
+        97%  { content: "Phot|"; }
+        98%  { content: "Photo|"; }
+        99%  { content: "Photog|"; }
+        100% { content: "Photographer|"; }
+      }
+      .home .content h1,
+      .home .content p
+      {
+        font-size: 72px;
+        font-weight: 600;
+      }
+      .about{
+        padding: 100px;
+      }
+      .about .right h3{
+      font-size:30px;
+    }
+      .about .right p{
+        font-weight:250;
+    font-size:20px;
+      }
+    /* Services section */
+    #SERVICES .header{
+        position: relative;
+    }
+    #SERVICES h2{
+        font-weight: 700;
+        font-size: 48px;
+    }
+#SERVICES .header p::before {
+    content: '';
+    position: absolute;
+    top: 100px;
+    left: 48%;
+    width: 40px;
+    height: 4px;
+    background-color: var(--blue)
+}
+#SERVICES .card-item .icons {
+    width: 120px;
+    height: 120px;
+    border: 10px solid #0078FF;
+    border-radius: var(--border-radius);
+    position: relative;
+    left: 30%;
+    transition: all 0.3s;
+}
+#SERVICES .card-item .icons:hover {
+    background-color: var(--blue);
+    border: 10px solid #f8fbffa5;
+}
+#SERVICES .card-item .icons:hover i {color: #ffffff;}
+/* Experiance Section */
+#exp {
+    padding: 100px;
+    background-image: linear-gradient(#0077ffae), url("./css/images/post-3.jpg");
+    background-size: cover;
+    background-position: center center;
+    min-height: 30vh;
+    width: 100%;
+    background-attachment: fixed;
+    margin-bottom: 50px;
+} 
+#exp .icons {
+    width: 90px;
+    height: 90px;
+    border: 12px solid #CDE1F8;
+    border-radius: var(--border-radius);
+    position: relative;
+    left: 35%;
+}
+
+
+
+
+
+
+
+#Portfolio .cardBox-item .icon-plus {
+    width: 40px;
+    height: 40px;
+    border: rgb(0, 119, 255) solid 2px;
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+#Portfolio .headerText{position: relative;}
+#Portfolio .headerText p::before {
+    content: '';
+    position: absolute;
+    top: 100px;
+    left: 48%;
+    width: 40px;
+    height: 4px;
+    background-color: var(--blue)
+}
+#Portfolio .cardBox-item{
+    overflow: hidden;
+}
+#Portfolio .cardBox-item .inner {
+    box-shadow: rgba(14, 63, 126, 0.04) 0px 0px 0px 1px, rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px, rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px, rgba(42, 51, 70, 0.04) 0px 6px 6px -3px, rgba(14, 63, 126, 0.04) 0px 12px 12px -6px, rgba(14, 63, 126, 0.04) 0px 24px 24px -12px;
+    overflow: hidden;
+}
+#Portfolio .cardBox-item .inner img{transition: transform 0.5s;}
+#Portfolio .cardBox-item .inner img:hover {transform: scale(1.20);}
+
+
+#Blog {
+    padding: 80px;
+}
+#Blog .headerText{position: relative;}
+#Blog .headerText p::before {
+    content: '';
+    position: absolute;
+    top: 100px;
+    left: 48%;
+    width: 40px;
+    height: 4px;
+    background-color: var(--blue)
+}
+#Blog .card-item .inner {position: relative;}
+#Blog .card-item .inner .center-card {
+    position: absolute;
+    left: 40%;
+    bottom: 200px;
+}
+#Blog .card-item .inner .center-card span {
+    height: 20px;
+    font-size: 12px;
+}
+#Blog .my-1:hover{
+    color: var(--blue);
+    cursor: pointer;
+}
+
+/* contact */
+.contacts{
+    background-image: linear-gradient(rgba(0, 123, 255, 0.6), rgba(0, 123, 255, 0.6)), url(./css/images/overlay-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 100px 0;
+}
+
+.contact{ 
+    border-color: #4588CE;
+}
+.contact .title {
+    font-weight: 500;
+  }
+  .contact .title h3::after {
+    content: "";
+    height: 3px;
+    width: 16%;
+    background-color: #0478fa;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+  }
+  .contact .btn {
+    border: 8px solid #0078ff;
+    background-color: #0078ff;
+    transition: 0.5s;
+  }
+  .contact .btn:hover,
+  .social div:hover {
+    background-color: #3393ff;
+  }
+  .social div {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 4px solid #0078ff;
+    margin-right: 10px;
+  }
+  .contact .content i {
+    color: #0078ff;
+  }
+  .social div i {
+    transform: translateY(25%);
+  }
+  .contact .content .prg {
+    font-size: 1.25rem;
+    font-weight: 300;
+  }
+  .contact .content p span {
+    font-size: 16px;
+    font-weight: 400;
+  }
+  footer {
+    background-color: #135baefc;
+    box-shadow: 0 2px 10 #0478fa;
+  }
